@@ -82,6 +82,7 @@ RAW_VERSION = _source_hash([_HERE / "control_flow_probe.py"])
 DERIVED_VERSION = _source_hash(
     [
         _HERE / "control_flow_probe.py",
+        _HERE / "service.py",
         _HERE / "periodic_jitter.py",
     ]
 )
