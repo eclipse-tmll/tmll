@@ -12,6 +12,7 @@ setup(
     name='tmll',
     version='0.0.30',
     packages=find_packages(include=['tmll', 'tmll.*']),
+    package_data={'tmll.rag': ['knowledge/*/*.md']},
     install_requires=requirements,
     long_description=long_description,
     long_description_content_type='text/markdown',
