@@ -10,3 +10,8 @@
 *.DS_Store
 
 .env
+# TMLL trace cache
+.tmll_cache/
+
+# TMLL RAG index (generated from tmll/rag/knowledge)
+tmll/rag/storage/
