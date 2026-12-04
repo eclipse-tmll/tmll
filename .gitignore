@@ -10,3 +10,5 @@
 *.DS_Store
 
 .env
+# TMLL trace cache
+.tmll_cache/
